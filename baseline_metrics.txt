@@ -1,0 +1,8 @@
+Baseline Metrics
+============================================================
+Compression time: 350.13 seconds
+Original size: 100000 bytes
+Compressed size: 38442 bytes
+Compression ratio: 2.60
+Decompression time: 340.51 seconds
+Total time: 690.64 seconds

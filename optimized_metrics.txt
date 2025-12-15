@@ -1,0 +1,8 @@
+Optimized Metrics
+============================================================
+Compression time: 75.14 seconds
+Original size: 100000 bytes
+Compressed size: 44656 bytes
+Compression ratio: 2.24
+Decompression time: 69.63 seconds
+Total time: 144.77 seconds

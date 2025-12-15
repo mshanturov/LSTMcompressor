@@ -1,0 +1,40 @@
+Baseline Profiling Results
+============================================================
+         131901203 function calls (126589445 primitive calls) in 680.921 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1895 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+  1392272  427.605    0.000  427.605    0.000 {built-in method tensorflow.python._pywrap_tfe.TFE_Py_FastPathExecute}
+   154054    1.322    0.000  241.038    0.002 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_math_ops.py:6895(mat_mul)
+    53958    1.197    0.000   92.182    0.002 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\math_ops.py:3400(matmul)
+    69598    0.385    0.000   59.212    0.001 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\backend\tensorflow\numpy.py:95(add)
+715760/597678    3.111    0.000   49.615    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\framework\tensor_conversion_registry.py:164(convert)
+   179102    0.965    0.000   42.872    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\framework\override_binary_operator.py:105(binary_op_wrapper)
+   277622    0.903    0.000   36.319    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_math_ops.py:7553(mul)
+   452984    1.337    0.000   32.198    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\profiler\trace.py:178(wrapped)
+   452984    0.671    0.000   29.256    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\framework\ops.py:698(convert_to_tensor)
+   111826    0.304    0.000   28.638    0.000 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\backend\tensorflow\core.py:83(__tf_tensor__)
+314418/313636    2.133    0.000   28.067    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\math_ops.py:940(cast)
+    79764    0.245    0.000   27.774    0.000 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\ops\nn.py:89(sigmoid)
+    79764    0.631    0.000   27.529    0.000 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\backend\tensorflow\nn.py:22(sigmoid)
+    27370    0.588    0.000   25.022    0.001 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\nn_ops.py:3516(bias_add)
+    27370    0.372    0.000   24.344    0.001 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_nn_ops.py:884(bias_add)
+   119646    0.184    0.000   24.019    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\resource_variable_ops.py:2374(_dense_var_to_tensor)
+   119646    0.249    0.000   23.835    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\resource_variable_ops.py:1612(_dense_var_to_tensor)
+   125132    0.377    0.000   23.658    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\math_ops.py:477(multiply)
+    27370    0.570    0.000   23.402    0.001 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_nn_ops.py:950(bias_add_eager_fallback)
+   119646    0.729    0.000   23.303    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\resource_variable_ops.py:651(value)
+   103236    0.773    0.000   23.248    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\tensor_math_operator_overrides.py:61(_mul_dispatch_factory)
+    53176    0.178    0.000   22.265    0.000 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\ops\numpy.py:6277(tanh)
+   119646    0.662    0.000   21.808    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\resource_variable_ops.py:813(_read_variable_op)
+    79764    0.959    0.000   21.445    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\math_ops.py:4075(sigmoid)
+   103236    0.937    0.000   21.024    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\math_ops.py:1704(_mul_dispatch)
+    53176    0.413    0.000   20.053    0.000 C:\Users\admin\miniconda3\Lib\site-packages\keras\src\backend\tensorflow\numpy.py:2683(tanh)
+    94634    0.313    0.000   19.435    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_math_ops.py:487(add_v2)
+    79764    0.307    0.000   18.437    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\gen_math_ops.py:11359(sigmoid)
+    70388    0.543    0.000   17.944    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\eager\execute.py:222(args_to_matching_eager)
+   119646    0.535    0.000   16.910    0.000 C:\Users\admin\miniconda3\Lib\site-packages\tensorflow\python\ops\resource_variable_ops.py:828(read_and_set_handle)
+
+
